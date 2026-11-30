@@ -2,7 +2,7 @@
 
 | **Name:** |darshan r | **Reg. No.:** |26007246 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | | **Batch / Section:** |  |
 
 ---
 
